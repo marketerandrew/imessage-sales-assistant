@@ -1,0 +1,31 @@
+.rex-agents/
+.worktrees/
+
+# Local runtime state and build output
+.env*
+.eve/logs/
+.eve/traces/
+.eve/
+.next/
+.output/
+.workflow/
+node_modules/
+out/
+dist/
+*.tsbuildinfo
+*.log
+
+# Local tests and reports
+tests/
+coverage/
+.nyc_output/
+test-results/
+playwright-report/
+playwright/.cache/
+
+# Demo videos
+videos/
+
+# Demo video projects built from the chat-thread component
+videos-0*/
+videos-imsg/

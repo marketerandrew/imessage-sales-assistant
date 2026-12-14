@@ -1,0 +1,33 @@
+{
+  "name": "territory-agent",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=24"
+  },
+  "scripts": {
+    "dev": "NEXT_TELEMETRY_DISABLED=1 EVE_TELEMETRY_DISABLED=1 next dev --hostname 127.0.0.1",
+    "migrate": "node tests/fixtures/database.mjs",
+    "test": "node --test 'tests/*.test.mjs'",
+    "typecheck": "tsc --noEmit",
+    "build": "export NEXT_TELEMETRY_DISABLED=1 EVE_TELEMETRY_DISABLED=1; eve build && next build"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "1.32.2",
+    "@vercel/connect": "2.10.0",
+    "ai": "7.1.5",
+    "eve": "1.11.0",
+    "next": "16.5.1",
+    "pg": "8.23.1",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "zod": "4.6.7"
+  },
+  "devDependencies": {
+    "@types/node": "24.19.5",
+    "@types/pg": "8.23.1",
+    "@types/react": "19.3.3",
+    "@types/react-dom": "19.3.0",
+    "typescript": "6.0.3"
+  }
+}
